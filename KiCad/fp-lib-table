@@ -1,0 +1,7 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Library")(type "KiCad")(uri "${KIPRJMOD}/Library.pretty")(options "")(descr ""))
+  (lib (name "Library-RV")(type "KiCad")(uri "/home/bluetiger/Dev/KiCAD/Library-RV.pretty")(options "")(descr ""))
+  (lib (name "wiz")(type "KiCad")(uri "${KIPRJMOD}/Library.pretty/wiz.pretty")(options "")(descr ""))
+  (lib (name "WIZ")(type "KiCad")(uri "${KIPRJMOD}/WIZ.pretty")(options "")(descr ""))
+)
